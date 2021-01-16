@@ -1,0 +1,45 @@
+# COVID SEVA BOT 
+
+## Need statement 
+
+RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low cost innovative bot that could be used for various essential functions related to COVID situation like: temperature detecting-display at the entrance of every school of our University, and or, Spraying Sanitizer etc. It is encouraging students to design a unique bot that could do multiple functions. 
+ 
+### 1.Existing DIY solutions to the problem 
+
+   I couldn’t find any exact existing solution to the problem, but there are separate solutions like temperature detecting display and automatic sanitizer dispenser. If we combine both of them, we will be able to achive the solution for the need statements 
+
+  Some existing solutions of temperature detector are, 
+
+  https://www.instructables.com/Remote-Object-Sensor-With-Arduino/ 
+
+  https://www.instructables.com/DIY-a-5-Minutes-Contactless-OLED-Thermometer-With-/ 
+
+  https://www.instructables.com/Infrared-Temperature-Sensor-MLX90614/  
+
+  https://www.youtube.com/watch?v=NzMncrfZAmU 
+
+  https://www.youtube.com/watch?v=XFASICwpY24 
+
+  https://www.youtube.com/watch?v=InAZWHvylr0 
+
+  https://www.youtube.com/watch?v=B7Aohi5FecA 
+
+  https://www.youtube.com/watch?v=TZrdSxMr5IU 
+
+  https://www.youtube.com/watch?v=5aYqfT7aMzg 
+
+  Some existing solutions of sanitizer dispenser are, 
+
+  https://www.instructables.com/Automatic-Hand-Sanitizer-Dispenser-1/ 
+
+  https://www.instructables.com/DIY-Automatic-Hand-Sanitizer/ 
+
+  https://www.instructables.com/Automatic-Hand-Sanitizer-2/ 
+
+  https://www.youtube.com/watch?v=6hASapzMa-o 
+
+  https://www.youtube.com/watch?v=GUQd0DXCz7I&t=179s 
+
+  https://www.youtube.com/watch?v=JliMiF2EQd8 
+
+  https://www.youtube.com/watch?v=R99VtcQfZpE 
