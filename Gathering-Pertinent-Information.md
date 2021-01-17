@@ -1,2 +1,2 @@
 Need Statement
- 
+ COVID Seva Bot; RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low cost innovative bot that could be used for various essential functions related to COVID Situation like;temperature detecting-display at the entrance of every school of our University,and or,Sparying Sanitizer etc.It is encouraging students to design a unique bot that could do multiple functions.  
