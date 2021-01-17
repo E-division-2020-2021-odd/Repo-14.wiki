@@ -7,4 +7,3 @@ Surviving DIY Solutions;
   machines as one and build a easy n affordable machine
 
 SOME AUTOMATIC SANITIZER DISPENSER 
-https://www.youtube.com/hashtag/covid19
