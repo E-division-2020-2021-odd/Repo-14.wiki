@@ -9,3 +9,4 @@ Surviving DIY Solutions;
 AUTOMATIC SANITIZER DISPENSER; https://youtu.be/jBHuBe5gmNo
 
 AUTOMATIC THERMAL SCANNER;https://www.youtube.com/hashtag/arduino
+                           https://youtu.be/XdJC_IetqxA
