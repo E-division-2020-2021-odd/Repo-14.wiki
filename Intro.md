@@ -19,6 +19,7 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
   3. Infrared-Temperature-Sensor-MLX90614                            
   https://www.instructables.com/Infrared-Temperature-Sensor-MLX90614/ 
 
+  4. Non-contact temperature sensor with arduino                                    
   https://www.youtube.com/watch?v=NzMncrfZAmU 
 
   https://www.youtube.com/watch?v=XFASICwpY24 
