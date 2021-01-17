@@ -6,3 +6,5 @@ Surviving DIY Solutions;
   is very high wich is not affordable. In exiting solutions Thermal Scanner and Automatic Hand Sanitizer Dispenser. So I think we can combine both the      
   machines as one and build a easy n affordable machine
 
+SOME AUTOMATIC SANITIZER DISPENSER 
+https://www.youtube.com/hashtag/covid19
