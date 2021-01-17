@@ -70,6 +70,7 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
 |5|DC Motor(Pump)|The motor works on Electromagnetic Induction||
 |6|Solenoid Valve|The solenoid valve works on the principle of electro magnetic induction||
 
+
  I Couldn't find any Existing solutions
 ### Cost Estimation
 |SI No.|Components|Cost|
