@@ -63,7 +63,7 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
 
 |Sl No.|Components Used|Principle |Links|
 |-|-|-|-|
-|1|Arduino|||
+|1|Arduino|The arduino works on the principle of controlling the voltage||
 |2|LCD Screen|The LCD works on the principle of blocking light||
 |3|IR Temp Sensor(MLX90614)|The working principle of infrared sensor is to transform the infrared radiation signal collected from objects and bodies into electrical signals||
 |4|IR Sensor|The IR sensor works on the principle of reflection of light ||
