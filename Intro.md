@@ -43,3 +43,7 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
   https://www.youtube.com/watch?v=JliMiF2EQd8 
 
   https://www.youtube.com/watch?v=R99VtcQfZpE 
+
+
+|Sl No.|Components_Used|Principle |Links|
+|-|-|-|-|
