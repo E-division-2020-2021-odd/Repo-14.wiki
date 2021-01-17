@@ -79,3 +79,4 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
 |4|IR Sensor|30|
 |5|DC Motor(Pump)|200|
 |6|Solenoid Valve|200|
+||Total|2430|
