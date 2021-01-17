@@ -22,14 +22,19 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
   4. Non-contact temperature sensor with arduino                                    
   https://www.youtube.com/watch?v=NzMncrfZAmU 
 
+  5. DIY Non-Contact Thermometer                                                     
   https://www.youtube.com/watch?v=XFASICwpY24 
 
+  6. Infrared Thermometer using Arduino and IR Temperature Sensor                             
   https://www.youtube.com/watch?v=InAZWHvylr0 
 
+  7. Arduino interface with MLX90614 Non contact Wireless temperature Sensor                                   
   https://www.youtube.com/watch?v=B7Aohi5FecA 
 
+  8. DIY Temperature Thermal Gun                                                           
   https://www.youtube.com/watch?v=TZrdSxMr5IU 
 
+  9. Smart Contactless IR Thermometer                                                         
   https://www.youtube.com/watch?v=5aYqfT7aMzg 
 
   Some existing solutions of sanitizer dispenser are, 
