@@ -45,5 +45,11 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
   https://www.youtube.com/watch?v=R99VtcQfZpE 
 
 
-|Sl No.|Components_Used|Principle |Links|
+|Sl No.|Components Used|Principle |Links|
 |-|-|-|-|
+|1|Arduino|||
+|2|LCD Screen|||
+|3|IR Temp Sensor(MLX90614)|||
+|4|IR Sensor|||
+|5|DC Motor(Pump)|||
+|6|Solenoid Valve|||
