@@ -69,3 +69,13 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
 |4|IR Sensor|The IR sensor works on the principle of reflection of light ||
 |5|DC Motor(Pump)|The motor works on Electromagnetic Induction||
 |6|Solenoid Valve|The solenoid valve works on the principle of electro magnetic induction||
+
+### Cost Estimation
+|SI No.|Components|Cost|
+|-|-|-|
+|1|Arduino|900|
+|2|LCD Screen|100|
+|3|IR Temp Sensor(MLX90614)|1000|
+|4|IR Sensor|30|
+|5|DC Motor(Pump)|200|
+|6|Solenoid Valve|200|
