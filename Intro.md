@@ -10,11 +10,11 @@ RK Innovations Pvt Ltd Co, a startup based at KLE Tech Park is designing a low c
 
   Some existing solutions of temperature detector are, 
 
-  https://www.instructables.com/Remote-Object-Sensor-With-Arduino/ 
+  https://www.instructables.com/Remote-Object-Sensor-With-Arduino/(Remote-Object-Sensor-With-Arduino) 
 
-  https://www.instructables.com/DIY-a-5-Minutes-Contactless-OLED-Thermometer-With-/ 
+  https://www.instructables.com/DIY-a-5-Minutes-Contactless-OLED-Thermometer-With-/(DIY-a-5-Minutes-Contactless-OLED-Thermometer)
 
-  https://www.instructables.com/Infrared-Temperature-Sensor-MLX90614/  
+  https://www.instructables.com/Infrared-Temperature-Sensor-MLX90614/(Infrared-Temperature-Sensor-MLX90614) 
 
   https://www.youtube.com/watch?v=NzMncrfZAmU 
 
