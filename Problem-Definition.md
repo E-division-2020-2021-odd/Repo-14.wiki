@@ -32,6 +32,7 @@
 |5|It should combine both temperature sensor and hand sanitizer|
 
 ## Problem definition version 1.1 :-
+To design an attractive and reliable covid seva bot which should be portable, it should have a good battery backup and should be able to display body temperature of the user, it should have combination of thermal scanner and automatic sanitizer dispenser
 
 
 # Identify constraints
@@ -43,6 +44,7 @@
 |4|It should be able to work for 6hrs in a streach|
 
 ## Problem definition version 1.2 :-
+To design an attractive and reliable covid seva bot, which should be portable. It should have a good battery backup it should be able to display body temperature of the user. It should be combination of thermal scanner and automatic sanitizer dispenser. The machine should be built within the budget of Rs 3000/- having dimensions of to 8 cubic feet, the working time of machine should be of 3 hours and it should be accomplished within 28th February
 
 
 # Establish Functions
@@ -53,4 +55,4 @@
 |3|It should be able to alert the authorities when necessary|
 
 ## Problem definition version 1.3 :-
-To design an attractive and reliable covid saver bot which should be portable it should have a good battery backup it should be able to display body temperature of the user it should be combination of thermal scanner and automatic sanderson dispenser the machine should be built within the budget of 3000 rupees having dimensions of to cubic feet the working time of machine should be of 3 hours and it should be accomplished within 27th March the bot should sant as the user by thermal sanitizing him it should alert the authority is by informing about those who don't undergo the process
+To design an attractive and reliable covid seva bot, which should be portable. It should have a good battery backup it should be able to display body temperature of the user. It should be combination of thermal scanner and automatic sanitizer dispenser. The machine should be built within the budget of Rs 3000/- having dimensions of to 8 cubic feet, the working time of machine should be of 3 hours and it should be accomplished within 28th February. The bot should thermaly scan and sanitize the user. It should also be able alert the authority about those who don't undergo the process and those who's temperature is not in the desired range.
