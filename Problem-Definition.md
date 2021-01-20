@@ -11,12 +11,48 @@
 |8|Shoud it be able to alert the officals, when temperature is not in the desired range|Yes,compulsorily|Function|
 |9|Should the Machine be fixed or Portable?|Portable is preferred|Function|
 |10|Is it supposed to look attractive?|yes|Objective|
+|11|Shoud it be able to alert the officals, if someone passes through eithout scanning|yes|Function|
+
 
 # Basic Survey and requirements
 |Sl.No|Observation from Surveys|Requirements|
 |-|-|-|
 |1|Cost|It's supposed to be less than 3000/-|
 |2|Weight|It should be portable|
-|3|||
-|4|||
-|5|||
+|3|Looks|It should Look Attractive|
+|4|Time Taken|It should finish It's Task in a very short period of time|
+
+# Identifying Client's Objectives
+|Sl.No|Objectives|
+|-|-|
+|1||
+|2||
+|3||
+|4||
+|5||
+
+## Problem definition version 1.1 :-
+
+
+# Identify constraints
+|Sl.No|Constraints|
+|-|-|
+|1||
+|2||
+|3||
+|4||
+|5||
+
+## Problem definition version 1.2 :-
+
+
+# Establish Functions
+|Sl.No|Functions|
+|-|-|
+|1||
+|2||
+|3||
+|4||
+|5||
+
+## Problem definition version 1.3 :-
