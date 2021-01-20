@@ -41,7 +41,7 @@ To design an attractive and reliable covid seva bot which should be portable, it
 |1|It should be built within the Budget of Rs.3000/-|
 |2|It's dimensions should be within 2 ft X 2 ft X 2ft|
 |3|It should be finished before 28th Feb|
-|4|It should be able to work for 6hrs in a streach|
+|4|It should be able to work for 3hrs in a streach|
 
 ## Problem definition version 1.2 :-
 To design an attractive and reliable covid seva bot, which should be portable. It should have a good battery backup it should be able to display body temperature of the user. It should be combination of thermal scanner and automatic sanitizer dispenser. The machine should be built within the budget of Rs 3000/- having dimensions of to 8 cubic feet, the working time of machine should be of 3 hours and it should be accomplished within 28th February
