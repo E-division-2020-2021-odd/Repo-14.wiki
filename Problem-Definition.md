@@ -25,11 +25,11 @@
 # Identifying Client's Objectives
 |Sl.No|Objectives|
 |-|-|
-|1||
-|2||
-|3||
-|4||
-|5||
+|1|It should be portable|
+|2|It should be attractive|
+|3|It should have good battery backup|
+|4|It should be able display temperature|
+|5|It should combine both temperature sensor and hand sanitizer|
 
 ## Problem definition version 1.1 :-
 
@@ -37,11 +37,10 @@
 # Identify constraints
 |Sl.No|Constraints|
 |-|-|
-|1||
-|2||
-|3||
-|4||
-|5||
+|1|It should be built within the Budget of Rs.3000/-|
+|2|It's dimensions should be within 2 ft X 2 ft X 2ft|
+|3|It should be finished before 28th Feb|
+|4|It should be able to work for 6hrs in a streach|
 
 ## Problem definition version 1.2 :-
 
@@ -49,10 +48,8 @@
 # Establish Functions
 |Sl.No|Functions|
 |-|-|
-|1||
-|2||
-|3||
-|4||
-|5||
+|1|It should be able to spray sanitizer|
+|2|It should be able to scan temperature|
+|3|It should be able to alert the authorities when necessary|
 
 ## Problem definition version 1.3 :-
