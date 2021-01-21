@@ -19,7 +19,7 @@
 |1|Cost|It's supposed to be less than 6000/-|
 |2|Weight|It should be portable|
 |3|Looks|It should Look Attractive|
-|4|Time Taken|It should finish It's Task in a very short period of time|
+|4|Time Taken|project should be finished within 6 weeks|
 
 # Identifying Client's Objectives
 |Sl.No|Objectives|
