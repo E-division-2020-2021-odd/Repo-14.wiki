@@ -6,7 +6,7 @@
 |3|What should be the Dimensions of Machine?|Dimensions : 2 ft X 2 ft X 2 ft|Constraint|
 |4|When is the Deadline?|Before 28th feb|Constraint|
 |5|Should it Display Anything?|It should Display the Temperature|Function|
-|6|Will there a power source be available or Should it have a battery?|Power supply will be available||
+|6|Will there a power source be available or Should it have a battery?|Power supply will be available|Objective|
 |7|Is it supposed to be automatic or manual|Semi-automatic|Function|
 |8|Shoud it be able to alert the officals, when temperature is not in the desired range|Yes,compulsorily|Function|
 |9|Should the Machine be fixed or Portable?|Portable is preferred|Function|
