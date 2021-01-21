@@ -11,7 +11,7 @@
 |8|Shoud it be able to alert the officals, when temperature is not in the desired range|Yes,compulsorily|Function|
 |9|Should the Machine be fixed or Portable?|Portable is preferred|Function|
 |10|Is it supposed to look attractive?|yes|Objective|
-|11|Shoud it be able to alert the officals, if someone passes through eithout scanning|yes|Function|
+|11|Shoud it be able to alert the officals, if someone passes through without scanning|yes|Function|
 
 
 # Basic Survey and requirements
