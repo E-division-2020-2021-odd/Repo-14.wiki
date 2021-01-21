@@ -16,7 +16,7 @@
 # Basic Survey and requirements
 |Sl.No|Observation from Surveys|Requirements|
 |-|-|-|
-|1|Cost|It's supposed to be less than 3000/-|
+|1|Cost|It's supposed to be less than 6000/-|
 |2|Weight|It should be portable|
 |3|Looks|It should Look Attractive|
 |4|Time Taken|It should finish It's Task in a very short period of time|
@@ -28,7 +28,7 @@
 |2|It should be attractive|
 |3|It should have good battery backup|
 |4|It should be able display temperature|
-|5|It should combine both temperature sensor and hand sanitizer|
+|5|It should combine both temperature sensor, hand sanitizer and carry essentials|
 
 ## Problem definition version 1.1 :-
 To design an attractive and reliable covid seva bot which should be portable, it should have a good battery backup and should be able to display body temperature of the user, it should have combination of thermal scanner and automatic sanitizer dispenser
@@ -37,9 +37,9 @@ To design an attractive and reliable covid seva bot which should be portable, it
 # Identify constraints
 |Sl.No|Constraints|
 |-|-|
-|1|It should be built within the Budget of Rs.3000/-|
+|1|It should be built within the Budget of Rs.6000/-|
 |2|It's dimensions should be within 2 ft X 2 ft X 2ft|
-|3|It should be finished before 28th Feb|
+|3|It should be finished before 6 weeks|
 |4|It should be able to work for 3hrs in a streach|
 
 ## Problem definition version 1.2 :-
