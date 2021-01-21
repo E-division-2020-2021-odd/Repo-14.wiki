@@ -31,7 +31,7 @@
 |5|It should combine both temperature sensor, hand sanitizer and carry essentials|
 
 ## Problem definition version 1.1 :-
-To design an attractive and reliable covid seva bot which should be portable, it should have a good battery backup and should be able to display body temperature of the user, it should have combination of thermal scanner and automatic sanitizer dispenser
+To design an attractive and reliable covid seva bot, which should be portable. It should have a good battery backup. It should be combination of thermal scanner, automatic sanitizer dispenser and carry essentials.
 
 
 # Identify constraints
@@ -43,7 +43,7 @@ To design an attractive and reliable covid seva bot which should be portable, it
 |4|It should be able to work for 3hrs in a streach|
 
 ## Problem definition version 1.2 :-
-To design an attractive and reliable covid seva bot, which should be portable. It should have a good battery backup it should be able to display body temperature of the user. It should be combination of thermal scanner and automatic sanitizer dispenser. The machine should be built within the budget of Rs 3000/- having dimensions of to 8 cubic feet, the working time of machine should be of 3 hours and it should be accomplished within 28th February
+To design an attractive and reliable covid seva bot, which should be portable. It should have a good battery backup. It should be combination of thermal scanner, automatic sanitizer dispenser and carry essentials. The machine should be built within the budget of Rs 6000/-, having dimensions of to 2 X 2 X 2 cubic feet, the working time of machine should be of atleast 3 hours in a single charge and it should be accomplished within a span of 6 weeks.
 
 
 # Establish Functions
