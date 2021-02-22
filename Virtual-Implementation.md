@@ -1,3 +1,5 @@
+Bill Of materials (BOM)
+
 |Sl.No| Part Name| Material with which | Specification of Part| Quantity required|
 |-----|----------|---------------------|----------------------|------------------|
 |     |          | the part is made|                          |                  |                                          
