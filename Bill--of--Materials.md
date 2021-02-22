@@ -7,3 +7,4 @@
 |4|ir sensor|-|-|1|
 |5|Arduino|-|Arduino Mega 2560 | 1|
 |6|Battery|-|12V|1| 
+
